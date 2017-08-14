@@ -1,3 +1,4 @@
+```
 Input options:
   --matrix MATRIX       KO matrix. REQUIRED.
   --transcriptome TRANSCRIPTOME
@@ -13,3 +14,4 @@ Output options:
 Query options:
   --queries QUERIES     A file containing the KEGG ids of the compounds from which to start in the metabolic network
   --depth DEPTH         Number of steps to take into the metabolic network
+```
