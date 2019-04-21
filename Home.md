@@ -8,5 +8,3 @@
 ### Generate an enrichment matrix from modules produced by annotate.
 ## [pathway](https://github.com/geronimp/enrichM/wiki/pathway)
 ### Generate a metabolic network from specific KEGG module or compounds.
-## [explore](https://github.com/geronimp/enrichM/wiki/explore)
-### Explore a metabolic network from a given compound.
